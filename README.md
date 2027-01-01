@@ -92,5 +92,9 @@ SQLite stores:
 
 Watch PlayForge AI in action:
 
-[▶️ Click here to watch the demo](C:\Users\Radhi\Videos\Screen Recordings\Screen Recording 2027-01-01 174715.mp4)
+[▶️ Click here to watch the demo](
+
+https://github.com/user-attachments/assets/18772b62-ff91-490a-898c-7e052b36c5ce
+
+)
 
