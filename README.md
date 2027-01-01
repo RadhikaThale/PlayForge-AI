@@ -88,5 +88,9 @@ SQLite stores:
 - Evaluation scores
 - Response latency
 - User ratings and comments
+## 🎥 Project Demo
 
+Watch PlayForge AI in action:
+
+[▶️ Click here to watch the demo](C:\Users\Radhi\Videos\Screen Recordings\Screen Recording 2027-01-01 174715.mp4)
 
